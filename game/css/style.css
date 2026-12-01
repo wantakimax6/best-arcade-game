@@ -1,0 +1,51 @@
+/* LANTERNFALL — style.css
+   The page around the canvas: a dark frame that lets the game fill the
+   window, centred, with the canvas scaled to fit while keeping its
+   4:3 aspect. No web fonts, no remote assets: everything is local. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #050614;
+  color: #f4f1ff;
+  font-family: Verdana, Geneva, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+#game {
+  display: block;
+  width: min(96vw, calc(96vh * 4 / 3));
+  height: auto;
+  aspect-ratio: 4 / 3;
+  background: #070a24;
+  border: 2px solid #3d2b6b;
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(77, 227, 255, 0.12), 0 0 24px rgba(0, 0, 0, 0.6);
+  cursor: crosshair;
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  color: #b9b3d9;
+  text-align: center;
+}
